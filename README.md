@@ -619,6 +619,7 @@ Welcome to *LeetCode Solutions*, a place where I keep all my LeetCode solutions.
 | [0222-count-complete-tree-nodes](https://github.com/JoiceGloriya/LeetInPeace/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/JoiceGloriya/LeetInPeace/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/JoiceGloriya/LeetInPeace/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/JoiceGloriya/LeetInPeace/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/JoiceGloriya/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0456-132-pattern](https://github.com/JoiceGloriya/LeetInPeace/tree/master/0456-132-pattern) |
 | [0493-reverse-pairs](https://github.com/JoiceGloriya/LeetInPeace/tree/master/0493-reverse-pairs) |
@@ -938,4 +939,8 @@ Welcome to *LeetCode Solutions*, a place where I keep all my LeetCode solutions.
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/JoiceGloriya/LeetInPeace/tree/master/0124-binary-tree-maximum-path-sum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/JoiceGloriya/LeetInPeace/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
