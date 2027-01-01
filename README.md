@@ -254,6 +254,7 @@ Welcome to *LeetCode Solutions*, a place where I keep all my LeetCode solutions.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/JoiceGloriya/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/JoiceGloriya/LeetInPeace/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/JoiceGloriya/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/JoiceGloriya/LeetInPeace/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/JoiceGloriya/LeetInPeace/tree/master/0027-remove-element) |
